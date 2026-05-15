@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Prompt Generator IA</title>
+
+<style>
+
+body{
+background:#0f172a;
+font-family:Arial;
+margin:0;
+padding:20px;
+color:white;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+}
+
+.box{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+margin-top:20px;
+}
+
+input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+margin-top:10px;
+font-size:16px;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+margin-top:15px;
+background:#22c55e;
+color:white;
+font-size:16px;
+}
+
+#result{
+margin-top:20px;
+background:#334155;
+padding:15px;
+border-radius:10px;
+white-space:pre-wrap;
+line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎨 Prompt Generator IA</h1>
+
+<div class="box">
+
+<input
+type="text"
+id="subject"
+placeholder="Sujet (ohatra: lion, samurai, car)">
+
+<input
+type="text"
+id="style"
+placeholder="Style (anime, cinematic, realistic...)">
+
+<input
+type="text"
+id="mood"
+placeholder="Ambiance (dark, futuristic...)">
+
+<button onclick="generatePrompt()">
+Créer Prompt
+</button>
+
+<div id="result"></div>
+
+</div>
+
+</div>
+
+<script>
+
+function generatePrompt(){
+
+let subject =
+document.getElementById("subject").value;
+
+let style =
+document.getElementById("style").value;
+
+let mood =
+document.getElementById("mood").value;
+
+let prompt =
+
+`Ultra detailed ${subject},
+${style} style,
+${mood} atmosphere,
+cinematic lighting,
+4K,
+highly detailed,
+masterpiece,
+sharp focus,
+professional photography,
+dramatic shadows,
+realistic textures`;
+
+document.getElementById("result")
+.innerHTML = prompt;
+
+}
+
+</script>
+
+</body>
+</html>
